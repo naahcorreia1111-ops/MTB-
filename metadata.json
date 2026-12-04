@@ -1,0 +1,8 @@
+{
+  "name": "Remix MTB Music",
+  "description": "Plataforma interativa de catálogo musical com visualizador em vinil, filtros por gêneros brasileiros e internacionais, perfil de usuário e painel administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

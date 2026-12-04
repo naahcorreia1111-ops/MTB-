@@ -1,0 +1,982 @@
+{
+  "usuarios": [
+    {
+      "idUsuario": 1,
+      "Nome": "Admin Master",
+      "Email": "admin@email.com",
+      "Senha": "817e898e96b2f313a57cf1890179f562:20423607a16003735c59b24d91d6c8de6beb7bcd3290196dfe4e17ffd53a0bc482fbe3f7a8728b77ca1b87fd5ac93690c37aa50ee09f598d249c9628eec934c4",
+      "TipoUsuario": "Admin",
+      "Ativo": true,
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "AvatarId": "br-anitta"
+    },
+    {
+      "idUsuario": 2,
+      "Nome": "Lucas Vibe",
+      "Email": "user@email.com",
+      "Senha": "c5c2fa5046881241efd586e1a667beb9:2e629f13a2eaec0a5a643048f136de948b489fd727bdb18788dd6d629823b8e47acbea6515274de802541dc897238db201d199e814e021ba8c99e8a0bb47a042",
+      "TipoUsuario": "Comum",
+      "Ativo": true,
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "AvatarId": "intl-weeknd"
+    },
+    {
+      "idUsuario": 3,
+      "Nome": "Ana Silva",
+      "Email": "ana@email.com",
+      "Senha": "b64eedcacde4149ae0fc2eb28b3794b0:c6665c23d2743da77509f1e5be1f57d1ace82443535095b728fd7fc5a80f02f9dbfd2f3deff6775b0dad4b8c7103234746fa2d62e5626202c4e45c20ad1c0505",
+      "TipoUsuario": "Admin",
+      "Ativo": false,
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "AvatarId": "intl-ariana"
+    },
+    {
+      "idUsuario": 4,
+      "Nome": "Mariana Costa",
+      "Email": "mariana.admin@email.com",
+      "Senha": "a2ec478239eaae51018701c69cd66cc2:3ed4be69cca9cca82dc587c204ea7a98d86ffd0906bf36e4c5a975008248422cff1bc8106a692d3390aa226c5869fdc890928d81c65840002859a23264a57eb7",
+      "TipoUsuario": "Admin",
+      "Ativo": true,
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "AvatarId": "br-iza"
+    },
+    {
+      "idUsuario": 5,
+      "Nome": "Camila Beat",
+      "Email": "camila@email.com",
+      "Senha": "27160c29ab218415cd4c4d7bca126362:cd6da0d730b9841dfc94e84881d9da9b1bd6e243abc2921a1c7856b2e7413929e0a06b56cdaba5e7ba384780617252cbaaff51b36e2bf6ee630c2c16b4ec6b3d",
+      "TipoUsuario": "Comum",
+      "Ativo": true,
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "AvatarId": "intl-dualipa"
+    },
+    {
+      "idUsuario": 6,
+      "Nome": "Rafael Som",
+      "Email": "rafael@email.com",
+      "Senha": "aa633b6819d37a811e53fc52e470530f:0c8db2fd4595891ef4a77b7cd25a3c42219038bd71ff98b8acfc8e875773e844183e8133eba01bff27b69433a4c1a6d0d7f2d825311a48529b45da69269e5f7f",
+      "TipoUsuario": "Comum",
+      "Ativo": true,
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "AvatarId": "br-pabllo"
+    }
+  ],
+  "generos": [
+    {
+      "idGenero": 1,
+      "Nome": "Pop",
+      "Descricao": "Refrões chicletes, produção polida e energia mainstream global.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 2,
+      "Nome": "Rock",
+      "Descricao": "Guitarras distorcidas, bateria marcante e atitude atemporal.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 3,
+      "Nome": "Hip-Hop / Rap",
+      "Descricao": "Beats pesados, rimas afiadas e cultura urbana de rua.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 4,
+      "Nome": "Eletrônica (EDM)",
+      "Descricao": "Sintetizadores pulsantes, drops hipnóticos e pistas noturnas.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 5,
+      "Nome": "R&B / Soul",
+      "Descricao": "Groove envolvente, vocais expressivos e harmonias aveludadas.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 6,
+      "Nome": "Jazz",
+      "Descricao": "Improviso livre, metais quentes e sofisticação harmônica.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 7,
+      "Nome": "Blues",
+      "Descricao": "Melancolia elétrica, escala pentatônica e raiz do rock.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 8,
+      "Nome": "Reggae",
+      "Descricao": "Contratempo solar, baixo profundo e vibração positiva.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 9,
+      "Nome": "Country",
+      "Descricao": "Violões de aço, narrativas da estrada e raízes folk.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 10,
+      "Nome": "Metal",
+      "Descricao": "Riffs extremos, pedal duplo veloz e intensidade máxima.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 11,
+      "Nome": "Punk",
+      "Descricao": "Três acordes diretos, urgência crua e espírito DIY.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 12,
+      "Nome": "Indie / Alternativo",
+      "Descricao": "Estética independente, texturas lo-fi e experimentação.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 13,
+      "Nome": "K-Pop",
+      "Descricao": "Coreografias milimétricas, mix de pop, trap e estética futurista.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 14,
+      "Nome": "Reggaeton",
+      "Descricao": "Dembow contagiante, percussão latina e calor das pistas.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 15,
+      "Nome": "Salsa",
+      "Descricao": "Metais vibrantes, clave afro-caribenha e dança incessante.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 16,
+      "Nome": "Música Clássica (Erudita)",
+      "Descricao": "Orquestrações sinfônicas, precisão secular e drama acústico.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 17,
+      "Nome": "Gospel",
+      "Descricao": "Corais poderosos, espiritualidade e emoção vocal.",
+      "Categoria": "Internacional"
+    },
+    {
+      "idGenero": 18,
+      "Nome": "Samba",
+      "Descricao": "Cavaquinho, pandeiro e a alma rítmica das rodas brasileiras.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 19,
+      "Nome": "Pagode",
+      "Descricao": "Samba de roda moderno com romantismo e refrão coletivo.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 20,
+      "Nome": "Sertanejo",
+      "Descricao": "Modas de viola, duetos apaixonados e arenas lotadas.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 21,
+      "Nome": "MPB (Música Popular Brasileira)",
+      "Descricao": "Poesia melódica que funde tradição e vanguarda nacional.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 22,
+      "Nome": "Bossa Nova",
+      "Descricao": "Violão sincopado, voz suave e brisa carioca dos anos 60.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 23,
+      "Nome": "Forró",
+      "Descricao": "Sanfona, zabumba e triângulo embalando o arrasta-pé.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 24,
+      "Nome": "Funk",
+      "Descricao": "Grave estalado dos bailes, tamborzão e potência das favelas.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 25,
+      "Nome": "Axé",
+      "Descricao": "Explosão percussiva de trio elétrico e carnaval baiano.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 26,
+      "Nome": "Frevo",
+      "Descricao": "Metais acelerados, sombrinhas no ar e energia de Olinda.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 27,
+      "Nome": "Trap Nacional",
+      "Descricao": "808 pesado, flow melódico e estética streetwear brasileira.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 28,
+      "Nome": "Piseiro",
+      "Descricao": "Teclado marcado, dança viral e batida nordestina atual.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 29,
+      "Nome": "Baião",
+      "Descricao": "Ritmo sertanejo raiz imortalizado por Luiz Gonzaga.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 30,
+      "Nome": "Choro",
+      "Descricao": "Virtuosismo instrumental brasileiro em flauta, bandolim e violão.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 31,
+      "Nome": "Maracatu",
+      "Descricao": "Tambores de nação, cortejo ancestral e força pernambucana.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 32,
+      "Nome": "Tecnobrega",
+      "Descricao": "Sintetizadores vibrantes, aparelhagens e pop amazônico do Pará.",
+      "Categoria": "Brasileiro"
+    },
+    {
+      "idGenero": 33,
+      "Nome": "Pagodão Baiano",
+      "Descricao": "Percussão pesada de Salvador, swingueira de rua e energia dos trios elétricos.",
+      "Categoria": "Brasileiro"
+    }
+  ],
+  "musicas": [
+    {
+      "idMusica": 1,
+      "Titulo": "Bohemian Rhapsody",
+      "Artista": "Queen",
+      "DataLancamento": "1975-10-31",
+      "DuracaoSegundos": 354,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/6b/2b/a5/6b2ba55e-d935-257b-3252-3b82ad07b7f6/mzvf_7891307742785955818.1920w.h264lc.U.p.m4v",
+      "Letra": "Is this the real life? Is this just fantasy?\nCaught in a landslide, no escape from reality\nOpen your eyes, look up to the skies and see\nI'm just a poor boy, I need no sympathy\nBecause I'm easy come, easy go, little high, little low\nAny way the wind blows doesn't really matter to me, to me\n\nMama, just killed a man\nPut a gun against his head, pulled my trigger, now he's dead\nMama, life had just begun\nBut now I've gone and thrown it all away\nMama, ooh, didn't mean to make you cry\nIf I'm not back again this time tomorrow\nCarry on, carry on as if nothing really matters\n\nI see a little silhouetto of a man\nScaramouche, Scaramouche, will you do the Fandango?\nThunderbolt and lightning, very, very frightening me\n(Galileo) Galileo, (Galileo) Galileo, Galileo Figaro, magnifico!\n\nSo you think you can stone me and spit in my eye?\nSo you think you can love me and leave me to die?\nOh, baby, can't do this to me, baby!\nJust gotta get out, just gotta get right outta here!\n\nNothing really matters, anyone can see\nNothing really matters\nNothing really matters to me",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 2,
+      "Titulo": "Evidências",
+      "Artista": "Chitãozinho & Xororó",
+      "DataLancamento": "1990-08-15",
+      "DuracaoSegundos": 279,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/c828895e9d49ac0477ef027c3d950421/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video118/v4/a8/b4/48/a8b448d7-83f0-13d9-3e0c-74158a22f468/mzvf_5784028645483878613.1920w.h264lc.U.p.m4v",
+      "Letra": "Quando eu digo que deixei de te amar\nÉ porque eu te amo\nQuando eu digo que não quero mais você\nÉ porque eu te quero\n\nEu tenho medo de te dar meu coração\nE confessar que eu estou em tuas mãos\nMas não posso imaginar o que vai ser de mim\nSe eu te perder um dia\n\nE nessa loucura de dizer que não te quero\nVou negando as aparências\nDisfarçando as evidências\nMas pra que viver fingindo\nSe eu não posso enganar meu coração?\nEu sei que te amo!",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 3,
+      "Titulo": "Garota de Ipanema",
+      "Artista": "Tom Jobim & Vinícius de Moraes",
+      "DataLancamento": "1964-03-19",
+      "DuracaoSegundos": 324,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/089a65d4ca9765bd2d27aac40709b797/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video124/v4/68/37/83/683783e6-9d6c-7e1a-9e9b-f04f1ff0ecb3/mzvf_3800445837792666540.640x464.h264lc.U.p.m4v",
+      "Letra": "Olha que coisa mais linda\nMais cheia de graça\nÉ ela, menina\nQue vem e que passa\nNum doce balanço\nA caminho do mar\n\nMoça do corpo dourado\nDo sol de Ipanema\nO seu balançado é mais que um poema\nÉ a coisa mais linda que eu já vi passar\n\nAh, por que estou tão sozinho?\nAh, por que tudo é tão triste?\nAh, a beleza que existe\nA beleza que não é só minha\nQue também passa sozinha",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 4,
+      "Titulo": "Baile de Favela",
+      "Artista": "MC João",
+      "DataLancamento": "2015-11-20",
+      "DuracaoSegundos": 198,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/c9a75678624f36445632cc119d103aaa/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video115/v4/92/1f/c7/921fc7f2-a597-c04f-7f56-a509e933c21f/mzvf_2514627964415903938.1920w.h264lc.U.p.m4v",
+      "Letra": "Ela veio quente hoje eu tô fervendo\nQuer desafiar, não tô entendendo\nSubiu no salto, desceu até o chão\nNo ritmo pesado do tamborzão\n\nO grave bate forte e faz tremer o som\nA pista incendeia e todo mundo entra no tom\nÉ baile de favela, energia sem igual\nBatida envolvente no compasso principal",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 5,
+      "Titulo": "Asa Branca",
+      "Artista": "Luiz Gonzaga",
+      "DataLancamento": "1947-03-03",
+      "DuracaoSegundos": 172,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/109d46db7e8f0714bd8c673ab8107b8c/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video114/v4/95/be/cf/95becf68-f69f-4c83-5948-9746ca9f3b80/mzvf_13582397299826875410.640x464.h264lc.U.p.m4v",
+      "Letra": "Quando olhei a terra ardendo\nQual fogueira de São João\nEu perguntei a Deus do céu, ai\nPor que tamanha judiação\n\nQue braseiro, que fornalha\nNem um pé de plantação\nPor falta d'água perdi meu gado\nMorreu de sede meu alazão\n\nAté mesmo a asa branca\nBateu asas do sertão\nEntão eu disse: adeus, Rosinha\nGuarda contigo meu coração",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 6,
+      "Titulo": "Máquina do Tempo",
+      "Artista": "Matuê",
+      "DataLancamento": "2020-09-10",
+      "DuracaoSegundos": 228,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/9ad06bcb9f0bfe52bbd5e6ff464e4ca4/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video115/v4/bc/a8/ea/bca8ea51-6891-f463-011c-a415a8da8f25/mzvf_6177342072084244055.1920w.h264lc.U.p.m4v",
+      "Letra": "Se eu pudesse voltar no tempo e mudar o jogo\nFazer tudo de novo com a mesma fé e fogo\nO grave do 808 ecoando pela cidade\nEntre sonhos e vitórias buscando a verdade\n\nSubindo de nível, olhando o horizonte neon\nTransformando cada verso em um novo som\nSem olhar pra trás, acelerando na contramão\nDe Fortaleza pro mundo inteiro em rotação",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 7,
+      "Titulo": "Construção",
+      "Artista": "Chico Buarque",
+      "DataLancamento": "1971-12-01",
+      "DuracaoSegundos": 384,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/1ba965333c86fd5f3fb3a98d22b55bc6/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video125/v4/60/6b/e7/606be739-95b1-07c0-c391-81af2b4f0303/mzvf_8761499450399751377.1920w.h264lc.U.p.m4v",
+      "Letra": "Amou daquela vez como se fosse a última\nBeijou sua mulher como se fosse a última\nE cada filho seu como se fosse o único\nE atravessou a rua com seu passo tímido\n\nSubiu a construção como se fosse máquina\nErgueu no patamar quatro paredes sólidas\nTijolo com tijolo num desenho mágico\nSeus olhos embotados de cimento e lágrima\n\nSentou pra descansar como se fosse sábado\nComeu feijão com arroz como se fosse um príncipe\nBebeu e soluçou como se fosse um náufrago\nDançou e gargalhou como se ouvisse música",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 8,
+      "Titulo": "How You Like That",
+      "Artista": "BLACKPINK",
+      "DataLancamento": "2020-06-26",
+      "DuracaoSegundos": 181,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/08b26a84be2b1030aef7c13a1720cf50/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video114/v4/1f/9b/d8/1f9bd869-ec83-8f09-23be-2e835ec968b0/mzvf_14690782461419233121.1920w.h264lc.U.p.m4v",
+      "Letra": "Look at you, now look at me\nLook at you, now look at me\nHow you like that?\nYou gon' like that, that-that-that-that\n\nNow look at you, now look at me\nBring out your boss bitch\nBlackpink in your area!\nLook up in the sky, it's a bird, it's a plane\nNeon lights flashing through the midnight rain",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 9,
+      "Titulo": "Blinding Lights",
+      "Artista": "The Weeknd",
+      "DataLancamento": "2019-11-29",
+      "DuracaoSegundos": 200,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video113/v4/6a/e8/e0/6ae8e039-4855-c1ec-ab87-1a349010859a/mzvf_5162835731448030244.1920w.h264lc.U.p.m4v",
+      "Letra": "I've been tryna call\nI've been on my own for long enough\nMaybe you can show me how to love, maybe\nI'm going through withdrawals\nYou don't even have to do too much\nYou can turn me on with just a touch, baby\n\nI said, ooh, I'm blinded by the lights\nNo, I can't sleep until I feel your touch\nI said, ooh, I'm drowning in the night\nOh, when I'm like this, you're the one I trust",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 10,
+      "Titulo": "Aquarela do Brasil",
+      "Artista": "Ary Barroso",
+      "DataLancamento": "1939-01-20",
+      "DuracaoSegundos": 245,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/3f81d5009845b12ce3f346540202f6b9/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video114/v4/1e/8f/0b/1e8f0bcf-ac69-bb10-81f1-3777fbd747a3/mzvf_6339898237367174193.640x480.h264lc.U.p.m4v",
+      "Letra": "Brasil, meu Brasil brasileiro\nMeu mulato inzoneiro\nVou cantar-te nos meus versos\nO Brasil, samba que dá\nBamboleio que faz gingar\nO Brasil do meu amor\nTerra de Nosso Senhor\n\nAbre a cortina do passado\nTira a mãe preta do cerrado\nBota o rei congo no congado\nBrasil! Brasil!",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 11,
+      "Titulo": "Cheia de Manias",
+      "Artista": "Raça Negra",
+      "DataLancamento": "1992-05-10",
+      "DuracaoSegundos": 212,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/c4fe2f9ecaed2c8c32ff553d78d20cf6/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video118/v4/7a/4c/44/7a4c4432-e29a-c6ce-6312-24ee3cbeca06/mzvf_8447468069843838589.1920w.h264lc.U.p.m4v",
+      "Letra": "Cheia de manias, toda dengosa\nMenina bonita, sabe que é gostosa\nCom esse seu jeito faz o que quer de mim\nDomina o meu coração, eu fico sem saber o que fazer\n\nDidididiê, didididiê ê ê\nDidididiê, didididiê ê ê\nQuero me entregar pra você, meu bem\nTe amar como nunca amei ninguém",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 12,
+      "Titulo": "One More Time",
+      "Artista": "Daft Punk",
+      "DataLancamento": "2000-11-13",
+      "DuracaoSegundos": 320,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video125/v4/f9/0e/d6/f90ed60a-a987-1dbb-a971-16a810c8ead0/mzvf_204661328966719781.640x480.h264lc.U.p.m4v",
+      "Letra": "One more time\nWe're gonna celebrate\nOh yeah, all right\nDon't stop the dancing\n\nOne more time\nMusic's got me feeling so free\nWe're gonna celebrate\nCelebrate and dance so free\nOne more time",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 13,
+      "Titulo": "Voando Pro Pará",
+      "Artista": "Joelma",
+      "DataLancamento": "2016-04-29",
+      "DuracaoSegundos": 205,
+      "CapaUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/ee/b5/9ceeb5fd-87ae-9090-6d6f-a39fa4c4b3ae/16UMGIM23314.rgb.jpg/600x600bb.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video115/v4/c6/e5/27/c6e52717-ad9b-13b7-ac3e-9e30812f3ca5/mzvf_5692338334374379305.1920w.h264lc.U.p.m4v",
+      "Letra": "Eu vou tomar um tacacá\nDançar, curtir, ficar de boa\nPois quando chego no Pará\nMe sinto bem, o tempo voa\n\nEu vou ficar por aqui\nQue aqui é o meu lugar\nEu vou tomar um tacacá\nE ser feliz pro que der e vier\nNo ritmo quente que faz balançar!",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 14,
+      "Titulo": "Poeira / Energia Baiana",
+      "Artista": "Ivete Sangalo",
+      "DataLancamento": "2003-08-22",
+      "DuracaoSegundos": 234,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/23bc861e5840d52c414e073b67d79c23/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video114/v4/bb/94/70/bb94708f-2880-9fe4-96c8-8316d8ae927c/mzvf_653205146403540566.720w.h264lc.U.p.m4v",
+      "Letra": "Poeira! Poeira!\nLevantou poeira!\nPor isso agora eu vou atrás da multidão\nNo trio elétrico batendo o coração\n\nTira o pé do chão que o axé chegou\nO tambor ressoa e o verão brilhou\nSalvador inteira canta em uma voz\nEssa festa linda feita só pra nós!",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 15,
+      "Titulo": "Smells Like Teen Spirit",
+      "Artista": "Nirvana",
+      "DataLancamento": "1991-09-10",
+      "DuracaoSegundos": 301,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/fb71ce45bc9d3f2cb53977cf18d43b0a/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/22/08/15/220815c9-2257-909a-ef38-fb30b332056b/mzvf_16463653080775829336.1920w.h264lc.U.p.m4v",
+      "Letra": "Load up on guns, bring your friends\nIt's fun to lose and to pretend\nShe's over-bored and self-assured\nOh no, I know a dirty word\n\nHello, hello, hello, how low\nWith the lights out, it's less dangerous\nHere we are now, entertain us\nI feel stupid and contagious\nHere we are now, entertain us",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 16,
+      "Titulo": "Penetra",
+      "Artista": "O Kannalha",
+      "DataLancamento": "2023-08-25",
+      "DuracaoSegundos": 155,
+      "CapaUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/55/18/2d/55182d34-9b12-87a5-cd12-1df44fb91c7f/196589825742.jpg/600x600bb.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/07/92/3d/07923d92-9b98-3040-cd66-257402b2139d/mzvf_7601573583869095222.1920w.h264lc.U.p.m4v",
+      "Letra": "O grave bate forte na rua de Salvador\nNo swing do pagodão o povo já se soltou\nChega na quebrada trazendo pressão no som\nO Kannalha no comando botando todo mundo no tom",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 17,
+      "Titulo": "Fraquinha",
+      "Artista": "O Kannalha",
+      "DataLancamento": "2022-05-12",
+      "DuracaoSegundos": 168,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/4154a9629b19afdb8321a4ca718cd5dc/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video115/v4/70/6f/22/706f2270-95a0-4fcf-0617-c6d296d81577/mzvf_6453765799516667612.1920w.h264lc.U.p.m4v",
+      "Letra": "Bate o surdo e o repique na palma da mão\nO paredão treme forte no meio do verão\nSwing de Salvador que não deixa ninguém parado\nPagodão raiz pesado em todo lado",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 18,
+      "Titulo": "DANÇARINA",
+      "Artista": "Pedro Sampaio & MC Pedrinho",
+      "DataLancamento": "2022-02-10",
+      "DuracaoSegundos": 139,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/5626480ab73cfe8eb486f1b2d7cd598f/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video113/v4/e3/e6/e4/e3e6e474-48e5-129c-a98f-3acfaa52ea2a/mzvf_9222457992065509616.1920w.h264lc.U.p.m4v",
+      "Letra": "DJ Pedro Sampaio soltando a batida na pista\nGrave eletrônico com funk que conquista\nTodo mundo dançando até o sol raiar\nA batida acelera e faz o corpo vibrar",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 19,
+      "Titulo": "GALOPA",
+      "Artista": "Pedro Sampaio",
+      "DataLancamento": "2021-09-16",
+      "DuracaoSegundos": 144,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/2ab12294d6e36b03de21c72bb57a6e2b/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video125/v4/41/38/ab/4138aba8-549e-ddcb-6424-1d326780e037/mzvf_10093081932127998569.1920w.h264lc.U.p.m4v",
+      "Letra": "Aumenta o grave que o beat já começou\nPedro Sampaio no comando incendiou o show\nParedão no talo, energia sem parar\nSobe o volume que a festa vai começar",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 20,
+      "Titulo": "POCPOC",
+      "Artista": "Pedro Sampaio",
+      "DataLancamento": "2023-11-23",
+      "DuracaoSegundos": 132,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/c6d99d33af58e50d3c3042d5f190e9a7/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video126/v4/78/2c/15/782c15d1-e28a-c790-7436-0b6282530d49/mzvf_14497645220027618205.1920w.h264lc.U.p.m4v",
+      "Letra": "Grave estalado e ritmo pra pista ferver\nNo compasso do funk ninguém consegue conter\nBatida marcante no repeat da madrugada\nEnergia máxima da primeira à última virada",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 21,
+      "Titulo": "Zona de Perigo",
+      "Artista": "Léo Santana",
+      "DataLancamento": "2022-12-09",
+      "DuracaoSegundos": 145,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/351f662274be1fb6a1e17bb7f0649793/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/45/8b/5b/458b5b73-1605-e8ab-545d-ac7a55c0c3b4/mzvf_11848870892836157462.1920w.h264lc.U.p.m4v",
+      "Letra": "Deslizando no trio no circuito de Salvador\nO Gigante puxando a multidão no calor\nSwing do pagodão com refrão de carnaval\nEnergia da Bahia em nível fenomenal",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 22,
+      "Titulo": "Posturado e Calmo",
+      "Artista": "Léo Santana",
+      "DataLancamento": "2023-05-19",
+      "DuracaoSegundos": 164,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/5cff6ea7673ff2b301237e9da56ada72/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/75/72/f6/7572f6eb-6d76-163c-24d6-b392133ad636/mzvf_2526318812620752036.1920w.h264lc.U.p.m4v",
+      "Letra": "Posturado e calmo, o grave batendo forte\nDa Barra até Ondina garantindo a nossa sorte\nMetais e percussão no pulso da avenida\nLéo Santana botando pressão na batida",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 23,
+      "Titulo": "Santinha",
+      "Artista": "Léo Santana",
+      "DataLancamento": "2016-11-25",
+      "DuracaoSegundos": 188,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/1847b26f814b4028e696776a3252111d/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video118/v4/2b/36/c4/2b36c485-786b-bcda-d80f-4273442df6ec/mzvf_7861370696238912038.1920w.h264lc.U.p.m4v",
+      "Letra": "Quando o trio passa o chão inteiro balança\nClássico do verão baiano que nunca cansa\nNa pipoca ou no camarote todo mundo vai cantar\nA energia de Salvador pronta pra decolar",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 24,
+      "Titulo": "Café PQG (Preto, Quente, Gostoso)",
+      "Artista": "O Kannalha",
+      "DataLancamento": "2026-10-16",
+      "DuracaoSegundos": 144,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/02be475ed6121fef2a927e28f5d22cc3/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video114/v4/6c/c4/07/6cc407ad-6150-81ec-5689-924133576917/mzvf_3996084083783974631.1920w.h264lc.U.p.m4v",
+      "Letra": "Café PQG, café PQG\nPreto, quente, gostoso pra ferver\nO swing do pagodão domina o verão inteiro\nDe Salvador pro Brasil com o grave brasileiro",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idMusica": 25,
+      "Titulo": "BATE COXA",
+      "Artista": "Pedro Sampaio, MC Marsha, MC Iguinho da CT & Gordinho Bolado",
+      "DataLancamento": "2026-11-26",
+      "DuracaoSegundos": 128,
+      "CapaUrl": "https://cdn-images.dzcdn.net/images/cover/a1daba932b0a93ef42df76700e88dcbf/500x500-000000-80-0-0.jpg",
+      "VideoUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/2a/dd/2c/2add2cbb-c24b-2911-60ed-c8df8bac6491/mzvf_415228718087230181.1920w.h264lc.U.p.m4v",
+      "Letra": "DJ Pedro Sampaio misturando os beats do Brasil\nDo Rio e São Paulo ao brega-funk que explodiu\nCoreografia pesada no calor da Bahia\nBate coxa no grave até nascer o dia",
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    }
+  ],
+  "musicaGeneros": [
+    {
+      "idMusica": 1,
+      "idGenero": 2
+    },
+    {
+      "idMusica": 1,
+      "idGenero": 1
+    },
+    {
+      "idMusica": 2,
+      "idGenero": 20
+    },
+    {
+      "idMusica": 2,
+      "idGenero": 21
+    },
+    {
+      "idMusica": 3,
+      "idGenero": 22
+    },
+    {
+      "idMusica": 3,
+      "idGenero": 6
+    },
+    {
+      "idMusica": 3,
+      "idGenero": 21
+    },
+    {
+      "idMusica": 4,
+      "idGenero": 24
+    },
+    {
+      "idMusica": 4,
+      "idGenero": 4
+    },
+    {
+      "idMusica": 5,
+      "idGenero": 29
+    },
+    {
+      "idMusica": 5,
+      "idGenero": 23
+    },
+    {
+      "idMusica": 6,
+      "idGenero": 27
+    },
+    {
+      "idMusica": 6,
+      "idGenero": 3
+    },
+    {
+      "idMusica": 7,
+      "idGenero": 21
+    },
+    {
+      "idMusica": 7,
+      "idGenero": 18
+    },
+    {
+      "idMusica": 8,
+      "idGenero": 13
+    },
+    {
+      "idMusica": 8,
+      "idGenero": 1
+    },
+    {
+      "idMusica": 8,
+      "idGenero": 4
+    },
+    {
+      "idMusica": 9,
+      "idGenero": 1
+    },
+    {
+      "idMusica": 9,
+      "idGenero": 5
+    },
+    {
+      "idMusica": 9,
+      "idGenero": 4
+    },
+    {
+      "idMusica": 10,
+      "idGenero": 18
+    },
+    {
+      "idMusica": 10,
+      "idGenero": 30
+    },
+    {
+      "idMusica": 11,
+      "idGenero": 19
+    },
+    {
+      "idMusica": 11,
+      "idGenero": 18
+    },
+    {
+      "idMusica": 12,
+      "idGenero": 4
+    },
+    {
+      "idMusica": 12,
+      "idGenero": 1
+    },
+    {
+      "idMusica": 13,
+      "idGenero": 32
+    },
+    {
+      "idMusica": 13,
+      "idGenero": 23
+    },
+    {
+      "idMusica": 14,
+      "idGenero": 25
+    },
+    {
+      "idMusica": 14,
+      "idGenero": 18
+    },
+    {
+      "idMusica": 15,
+      "idGenero": 2
+    },
+    {
+      "idMusica": 15,
+      "idGenero": 12
+    },
+    {
+      "idMusica": 15,
+      "idGenero": 11
+    },
+    {
+      "idMusica": 16,
+      "idGenero": 33
+    },
+    {
+      "idMusica": 16,
+      "idGenero": 19
+    },
+    {
+      "idMusica": 16,
+      "idGenero": 25
+    },
+    {
+      "idMusica": 17,
+      "idGenero": 33
+    },
+    {
+      "idMusica": 17,
+      "idGenero": 19
+    },
+    {
+      "idMusica": 18,
+      "idGenero": 24
+    },
+    {
+      "idMusica": 18,
+      "idGenero": 1
+    },
+    {
+      "idMusica": 18,
+      "idGenero": 4
+    },
+    {
+      "idMusica": 19,
+      "idGenero": 24
+    },
+    {
+      "idMusica": 19,
+      "idGenero": 4
+    },
+    {
+      "idMusica": 19,
+      "idGenero": 1
+    },
+    {
+      "idMusica": 20,
+      "idGenero": 24
+    },
+    {
+      "idMusica": 20,
+      "idGenero": 1
+    },
+    {
+      "idMusica": 20,
+      "idGenero": 4
+    },
+    {
+      "idMusica": 21,
+      "idGenero": 33
+    },
+    {
+      "idMusica": 21,
+      "idGenero": 25
+    },
+    {
+      "idMusica": 21,
+      "idGenero": 19
+    },
+    {
+      "idMusica": 22,
+      "idGenero": 33
+    },
+    {
+      "idMusica": 22,
+      "idGenero": 25
+    },
+    {
+      "idMusica": 22,
+      "idGenero": 19
+    },
+    {
+      "idMusica": 23,
+      "idGenero": 33
+    },
+    {
+      "idMusica": 23,
+      "idGenero": 25
+    },
+    {
+      "idMusica": 24,
+      "idGenero": 33
+    },
+    {
+      "idMusica": 24,
+      "idGenero": 19
+    },
+    {
+      "idMusica": 24,
+      "idGenero": 25
+    },
+    {
+      "idMusica": 25,
+      "idGenero": 24
+    },
+    {
+      "idMusica": 25,
+      "idGenero": 1
+    },
+    {
+      "idMusica": 25,
+      "idGenero": 4
+    }
+  ],
+  "counters": {
+    "usuario": 6,
+    "genero": 33,
+    "musica": 25,
+    "playlist": 8
+  },
+  "playlists": [
+    {
+      "idPlaylist": 1,
+      "idUsuario": 1,
+      "Nome": "Clássicos de Estádio & Rock",
+      "Descricao": "Hinos atemporais para aumentar o volume no máximo.",
+      "musicasIds": [
+        1,
+        15,
+        9,
+        12
+      ],
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idPlaylist": 2,
+      "idUsuario": 1,
+      "Nome": "Esquenta Brasilidades",
+      "Descricao": "Do samba e bossa nova até o funk e axé sem perder o ritmo.",
+      "musicasIds": [
+        3,
+        4,
+        7,
+        10,
+        14
+      ],
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idPlaylist": 3,
+      "idUsuario": 2,
+      "Nome": "Pista Neon Y2K",
+      "Descricao": "Eletrônica, K-Pop e Trap nacional para ouvir no repeat.",
+      "musicasIds": [
+        8,
+        12,
+        6,
+        9,
+        18,
+        19,
+        25
+      ],
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idPlaylist": 4,
+      "idUsuario": 1,
+      "Nome": "Salvador",
+      "Descricao": "Pagodão baiano, axé, trio elétrico e calor da Bahia com Léo Santana, O Kannalha, Ivete Sangalo e Pedro Sampaio.",
+      "musicasIds": [
+        21,
+        16,
+        22,
+        17,
+        23,
+        14,
+        18,
+        24
+      ],
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idPlaylist": 5,
+      "idUsuario": 2,
+      "Nome": "Salvador",
+      "Descricao": "Pagodão baiano, axé, trio elétrico e calor da Bahia com Léo Santana, O Kannalha, Ivete Sangalo e Pedro Sampaio.",
+      "musicasIds": [
+        21,
+        16,
+        22,
+        17,
+        23,
+        14,
+        18,
+        24
+      ],
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idPlaylist": 6,
+      "idUsuario": 4,
+      "Nome": "Salvador",
+      "Descricao": "Pagodão baiano, axé, trio elétrico e calor da Bahia com Léo Santana, O Kannalha, Ivete Sangalo e Pedro Sampaio.",
+      "musicasIds": [
+        21,
+        16,
+        22,
+        17,
+        23,
+        14,
+        18,
+        24
+      ],
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idPlaylist": 7,
+      "idUsuario": 5,
+      "Nome": "Salvador",
+      "Descricao": "Pagodão baiano, axé, trio elétrico e calor da Bahia com Léo Santana, O Kannalha, Ivete Sangalo e Pedro Sampaio.",
+      "musicasIds": [
+        21,
+        16,
+        22,
+        17,
+        23,
+        14,
+        18,
+        24
+      ],
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "idPlaylist": 8,
+      "idUsuario": 6,
+      "Nome": "Salvador",
+      "Descricao": "Pagodão baiano, axé, trio elétrico e calor da Bahia com Léo Santana, O Kannalha, Ivete Sangalo e Pedro Sampaio.",
+      "musicasIds": [
+        21,
+        16,
+        22,
+        17,
+        23,
+        14,
+        18,
+        24
+      ],
+      "DataCadastro": "2026-01-15T10:00:00.000Z",
+      "DataAtualizacao": "2026-01-15T10:00:00.000Z"
+    }
+  ],
+  "curtidas": [
+    {
+      "idUsuario": 1,
+      "idMusica": 1
+    },
+    {
+      "idUsuario": 1,
+      "idMusica": 3
+    },
+    {
+      "idUsuario": 1,
+      "idMusica": 8
+    },
+    {
+      "idUsuario": 2,
+      "idMusica": 1
+    },
+    {
+      "idUsuario": 2,
+      "idMusica": 6
+    }
+  ]
+}
